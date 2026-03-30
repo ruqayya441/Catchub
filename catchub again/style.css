@@ -1,0 +1,149 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background: #fff;
+  color: #222;
+  overflow-x: hidden;
+}
+
+/* MAIN CONTAINER */
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+/* HERO SECTION */
+.hero {
+  padding: 20px 0 20px;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center; /* vertical alignment */
+  gap: 40px;           /* horizontal spacing */
+}
+
+.hero-left {
+  text-align: left;
+}
+
+.hero-left img {
+  height: 140px;
+  margin-bottom: 10px;
+}
+
+.hero-left p {
+  font-weight: 700;
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 18px;
+}
+
+.hero-buttons img {
+  height: 65px;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.hero-buttons img:hover {
+  transform: translateY(-3px);
+}
+
+.hero-right img {
+  width: 100%;
+  max-width: 600px;
+  display: block;
+}
+
+/* SECTIONS */
+.section {
+  padding: 20px 0; /* vertical spacing */
+}
+
+.section-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center; /* vertical alignment */
+  gap: 60px;           /* space between image and text */
+}
+
+.text {
+  max-width: 450px;
+}
+
+.text h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.text p {
+  font-size: 18px;
+  color: #6b6b6b;
+  line-height: 1.5;
+}
+
+/* IMAGE */
+.image img {
+  width: 100%;
+  max-width: 600px;
+  display: block;
+}
+
+/* REVERSE SECTION */
+.section.reverse .image {
+  order: 2;
+}
+
+.section.reverse .text {
+  order: 1;
+}
+
+/* FOOTER */
+.footer {
+  padding: 30px 0;
+  text-align: center;
+}
+
+.footer img {
+  height: 35px;
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+/* REMOVE EXTRA MARGINS/PADDINGS */
+.container,
+.section-inner,
+.hero-inner {
+  margin: 0;
+  padding: 0;
+}
+
+.text h2,
+.text p,
+.image img,
+.hero-left img,
+.hero-right img,
+.hero-buttons img {
+  margin: 0;
+  padding: 0;
+  display: block;
+}
+
+/* DESKTOP ONLY: No media queries */
